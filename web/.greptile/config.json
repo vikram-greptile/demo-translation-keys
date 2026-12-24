@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {
+      "id": "require-all-locale-keys",
+      "rule": "For each translation key added, renamed, or edited in this pull request, compare its full path against web/locales/<locale>.json for every locale in web/supported-locales.json. If a catalog lacks that key, name the full key path and missing locale. Do not flag unchanged keys or value-only edits when every supported catalog has the key.",
+      "scope": ["locales/**"],
+      "severity": "medium"
+    }
+  ]
+}
